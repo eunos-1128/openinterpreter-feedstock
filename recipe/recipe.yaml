@@ -14,7 +14,7 @@ source:
     - patches/0003-increase-chatgpt-recursion-limit.patch
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       CARGO_PROFILE_RELEASE_STRIP: symbols
